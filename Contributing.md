@@ -10,13 +10,14 @@ The plugin has already been translated at least partially by a couple of differe
 - JellyBrick (Korean)
 - hyrious (Chinese)
 - rashid (Russian)
+
 but there's still many languages left and new additions to be added to existing translations, so if you want to help out you can improve existing translations or add new languages by submitting a pull request, or if you don't have github contact me and I'll figure something out.
 
 ## Feature requests
 If you're reading this and version 5.0 has not been released yet you are in luck. I still accept feature requests until I'm done with this release. After that I will decide on each suggestion if I have the time and motivation to implement it.
 
 ## Bug reports
-Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), if you do not have github, you can try the obs forums or any other methods of contacting me.
+Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), if you do not have github, you can try the obs forums or any other methods of [contacting](wiki#Contact) me.
 
 ## Submitting overlays
-If you've made a preset and are willing to give it out under the Mozilla Public Licence 2.0, you can send it my way over any contact method you want.
+If you've made a preset and are willing to give it out under the Mozilla Public Licence 2.0, you can send it my way over any [contact method](wiki#Contact) you want.
