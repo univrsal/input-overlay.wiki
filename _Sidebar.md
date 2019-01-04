@@ -1,4 +1,4 @@
-- Installation
+- [Installation](../Installation)
 - Usage
 - Creating overlays
 - Contributing
