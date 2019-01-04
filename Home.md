@@ -1,7 +1,11 @@
 # input-overlay wiki
 ### Contents
 - Installation
-- Usage
+- [Usage](../Usage)
+  - [input-overlay](../Usage#input-overlay)
+  - [input-history](../Usage#input-history)
+  - [Remote connection](../Usage#remote-connection)
+  - [io-cct](../Usage#io-cct)
 - Creating overlays
 - Contributing
   - Developing
