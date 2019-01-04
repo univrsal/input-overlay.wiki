@@ -1,4 +1,3 @@
-# Installation
 First of: There are video tutorials, if they are more to your liking you can watch them [here](WIP).
 
 1. Get the latest [release](https://github.com/univrsal/input-overlay/releases/tag/v4.7.4):
