@@ -1,0 +1,11 @@
+- Installation
+- Usage
+- Creating overlays
+- Contributing
+  - Developing
+  - Translating
+  - Feature requests
+  - Bug reports
+  - Submitting overlays
+- FAQ
+- Contact
