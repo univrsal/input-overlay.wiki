@@ -5,6 +5,7 @@ This new source type takes an image and a config file to visualize the current s
 First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./io-cct). For this test I'll use ``wasd.zip``.
 
 Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
+
 ![obs](https://i.imgur.com/Ox65c5D.png)
 
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
@@ -29,9 +30,34 @@ This option is very useful, since mouse movement is only really interesting when
 
 So first of if you do play in full screen, you can assume that horizontal center is ``Screen Width / 2`` and vertical center is ``Screen height / 2``. If that doesn't work you'll have to use the second method.
 
-If you do not play in full screen or using the screen size didn't work, you can use this method. Start the program called ``demo_hook.exe`` (There's also a linux version), which is located inside the "util" folder in the release zip archive. On windows I'd recommend you hold Shift and then right click somewhere inside the folder and then click on ``Open PowerShell window here``. Then type ``demo_hook.exe`` and press enter, that way the command line will stay open even after the program has closed. After you've started it enter your game and move your mouse around for a while.
+If you do not play in full screen or using the screen size didn't work, you can use this method. Start the program called ``demo_hook.exe`` (There's also a linux version), which is located inside the "util" folder in the release zip archive. On windows I'd recommend you hold Shift and then right click somewhere inside the folder (Not on any file) and then click on ``Open PowerShell window here``. Then type ``demo_hook.exe`` and press enter, that way the command line will stay open even after the program has closed. After you've started it enter your game and move your mouse around for a while. Then press Escape, which will close the program. Now after you leave the game the command line will be full of input which looks like this:
+
+``id=9,when=0,mask=0x0,x=581,y=475,button=0,clicks=0``
+
+Now what we're interested in are the values ``x=581`` and ``y=475``. Everytime you move your mouse in the game the game will put it back to the center of the game screen. So there should now be a lot of lines which all contain roughly the same x and y values. Take the one that appears the most and put the x values as ``horizontal center`` and the y values as ``vertical center``. If you have to screens you can also leave the program running on the second screen so you can monitor the values while in game.
+
+#### Mouse deadzone
+This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
+
 ## input-history
 
 ## Remote connection
+The remote connection allows you to connect multiple computers with input-overlay and display their input on stream. For this you'll have to configure input-overlay first, though:
+1. Go to ``Tools`` at the top of obs-studio
+2. Click on ``input-overlay configuration``
+3. Check ``Enable remote connection``
+4. Specify which port to use for network communication (default is fine)
+5. Restart obs-studio
 
+Now you'll have to start the client software on all devices that you want to connect. The client software can be found in the "util" folder inside the release zip. To start it provide it with the following arguments:
+
+``io_client.exe <server ip> <client name> <port>``
+
+Run the program with no arguments to see the whole list. The server IP will be shown in the configuration screen of obs-studio (On linux you'll have to find it out over other methods ``$ ip addr`` or ``$ ipconfig``). This is the local IP address of the computer that runs obs-studio.
+
+Now if the connection has been established, you can choose which overlay source the input of which client:
+
+![source selection](https://i.imgur.com/nt96z9D.png)
+
+If anything went wrong, you can enable logging in the input-overlay configuration and check the log for more information.
 ## io-cct
