@@ -1,11 +1,17 @@
-- [Installation](../wiki/Installation)
-- Usage
-- Creating overlays
-- Contributing
-  - Developing
-  - Translating
-  - Feature requests
-  - Bug reports
-  - Submitting overlays
-- FAQ
-- Contact
+- [Installation](./Installation)
+- [Usage](./Usage)
+  - [input-overlay](./Usage#input-overlay)
+  - [input-history](./Usage#input-history)
+  - [Remote connection](./Usage#remote-connection)
+  - [io-cct](./Usage#io-cct)
+- [Creating presets](Creating-presets)
+  - [input-overlay](Creating-presets#input-overlay)
+  - [input-history](Creating-presets#input-history)
+- [Contributing](Contributing)
+  - [Developing](Contributing#Developing)
+  - [Translating](Contributing#Translating)
+  - [Feature requests](Contributing#feature-requests)
+  - [Bug reports](Contributing#bug-reports)
+  - [Submitting overlays](Contributing#submitting-overlays)
+- [FAQ](#FAQ)
+- [Contact](#Contact)
