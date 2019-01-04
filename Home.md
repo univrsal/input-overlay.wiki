@@ -1,4 +1,5 @@
 # input-overlay wiki
+## This wiki is work in progress, so if you see any mention of videos without any links, chances are they don't exist, yet
 ### Contents
 - Installation
 - [Usage](../Usage)
