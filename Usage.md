@@ -60,4 +60,64 @@ Now if the connection has been established, you can choose which overlay source 
 ![source selection](https://i.imgur.com/nt96z9D.png)
 
 If anything went wrong, you can enable logging in the input-overlay configuration and check the log for more information.
+
 ## io-cct
+This program lets you create config files for overlays. You can download the most recent version of it along the [latest release](https://github.com/univrsal/input-overlay/releases). Once you opened it, just provide it with an existing or new config path and a valid image file:
+
+![iocct](https://i.imgur.com/X39dmBp.png)
+
+Click OK and you can start editing/creating. The controls are:
+- Left click select top most element
+- Right click and dragging moves the view around
+- Scrolling zooms in/out
+
+You can now add, modify and remove elements with the controls on the right. These are the current available types:
+- Static texture
+- Buttons
+- Mouse wheel
+- Mouse movement
+- Gamepad analog stick
+- Gamepad trigger
+- Gamepad ID
+- Text
+- Gamepad D-Pad
+
+Most of them are pretty straightforward: Select the subregion of the unpressed texture and fill out the information on the left. Here are all explanations for the properties of each type:
+
+#### Button
+Keycode can be recorded, if "Record keybind" is checked. Then just select the textbox and press the respective key or button.
+
+#### Mouse wheel
+As explained in the tool, you only have to select the texture that shows the default mouse wheel. On the right side next to should be in order (and with a 3 pixel gap in between each): Mouse wheel pressed down, mouse wheel scrolling up, mouse wheel scrolling down
+
+#### Mouse movement
+The type can either be moving texture or arrow. Moving texture means that the texture you selected will rest where you place the element later and will move in the directions you move your mouse. The radius defines by how much it can at maximum move.
+
+The arrow type means that the texture will be rotated to point in the direction the mouse is being moved. For the rotation the center of the element will be used. The radius is not used for this type.
+
+#### Gamepad analog stick
+You can choose whether this stick will represent the movement of the left analog stick on your gamepad or the right one as well as the maximum radius it can move in any direction.
+
+#### Gamepad trigger
+You can choose whether this trigger will represent the left or the right trigger on your gamepad. If "Is button" is checked the element will only show either the unpressed texture or the pressed one after a certain threshold is surpassed (Triggers are the type of button on the gamepad that can be pressed down with different strength). If it is not set the strength with which the trigger is being pressed will be represented by gradually filling up the unpressed texture with the filled texture. You can choose in which direction the progression is being displayed with the option "Fill direction:".
+
+#### Gamepad ID
+This one is self explanatory. It will show which player is using this gamepad. You select the texture with Player one being selected and then next to it in order (with a 3 pixel gap in between each): Player 2, 3, 4.
+
+#### Text
+For this one you don't have to select any texture part. Just type in any text you'd like to display and the format for it, which is also explained in the program:
+- %w will turn into the amount the scroll wheel has been scrolled up or down
+- %l will turn into the amount of left mouse clicks
+- %r will turn into the amount of right mouse clicks
+- %m will turn into the amount of middle mouse clicks
+- %x will turn into the global mouse position x
+- %y will turn into the global mouse position y
+
+"Reset numbers frequently" means that for example the left click counter will be reset once anything, but the left mouse button was clicked. This applies to all mouse button counters.
+
+#### Gamepad D-Pad
+As it is explained in the program you have to select the Texture that shows the dpad centered (E.g. an arcade stick, which is in the center). And then next to it in order (with a 3 pixel gap in between each): Dpad to the left, right, up, down, top left, top right, bottom left and bottom right.
+
+***
+
+That's all there's to the different element types.
