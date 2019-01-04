@@ -2,11 +2,11 @@
 ## This wiki is work in progress, so if you see any mention of videos without any links, chances are they don't exist, yet
 ### Contents
 - Installation
-- [Usage](../Usage)
-  - [input-overlay](../Usage#input-overlay)
-  - [input-history](../Usage#input-history)
-  - [Remote connection](../Usage#remote-connection)
-  - [io-cct](../Usage#io-cct)
+- [Usage](./Usage)
+  - [input-overlay](./Usage#input-overlay)
+  - [input-history](./Usage#input-history)
+  - [Remote connection](./Usage#remote-connection)
+  - [io-cct](./Usage#io-cct)
 - Creating overlays
 - Contributing
   - Developing
