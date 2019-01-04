@@ -85,7 +85,7 @@ You can now add, modify and remove elements with the controls on the right. Thes
 Most of them are pretty straightforward: Select the subregion of the unpressed texture and fill out the information on the left. Here are all explanations for the properties of each type:
 
 #### Button
-Keycode can be recorded, if "Record keybind" is checked. Then just select the textbox and press the respective key or button.
+Keycodes can be recorded, if "Record keybind" is checked. Then just select the textbox and press the respective key or button.
 
 #### Mouse wheel
 As explained in the tool, you only have to select the texture that shows the default mouse wheel. On the right side next to should be in order (and with a 3 pixel gap in between each): Mouse wheel pressed down, mouse wheel scrolling up, mouse wheel scrolling down
