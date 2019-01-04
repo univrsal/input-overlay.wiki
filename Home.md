@@ -9,8 +9,8 @@
   - Feature requests
   - Bug reports
   - Submitting overlays
-- FAQ
-- Contact
+- [FAQ](#FAQ)
+- [Contact](#Contact)
 ***
 
 ### FAQ
@@ -36,3 +36,12 @@ Yes and no. The only dependency I use is compatible with macOS, but I can not de
 
 **How does this feature work?**
 There's a video explaining (I lied, it's not done yet :P) all current features of 5.0, I encourage you to watch it and if you still have questions feel free to ask me.
+
+***
+### Contact
+You can reach me over
+- [email](mailto:universailp@web.de)
+- [twitter](twitter.com/univrsal_)
+- Here on github
+- [OBS forums](obsproject.com/forum/members/universallp.53146/)
+- Discord/the OBS Discord (universal#8427).
