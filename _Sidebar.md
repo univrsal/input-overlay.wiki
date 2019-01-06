@@ -13,5 +13,5 @@
   - [Feature requests](Contributing#feature-requests)
   - [Bug reports](Contributing#bug-reports)
   - [Submitting overlays](Contributing#submitting-overlays)
-- [FAQ](#FAQ)
-- [Contact](#Contact)
+- [FAQ](../wiki#FAQ)
+- [Contact](../wiki#Contact)
