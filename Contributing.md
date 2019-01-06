@@ -1,6 +1,6 @@
 There's a reason that this is an open source project: You can (and I encourage you to) contribute.
 Whatever it is, as long as you feel it would add to this project, you can help the development of this project and submit your contributions.
-Since I started this project over a year ago it has quite increased in size, so any helping hand would be definitely be welcome.
+Since I started this project over a year ago it has increased quite in size, so any helping hand would be definitely be welcome.
 
 ## Developing
 If you know C/C++ or feel like you want to learn it and need something to motivate you, you are welcome to fork this project and submit any improvements you made. If you need help on how to setup obs-studio in Visual Studio or on linux, feel free to ask me and I'll try to help you out.
