@@ -35,7 +35,7 @@ Unless it's very trivial I don't plan on adding anything after 5.0. You can stil
 
 **Why doesn't my gamepad work?**
 
-First of if you're on windows, your gamepad has to work with XInput (Microsoft's API for gamepads) aka. it has to be an xbox gamepad. If you're using a dualshock you'll have to use a special tool, which mimics an xbox controller (e.g. [DS4 Tool](https://ds4tool.com), [DS4Windows](http://ds4windows.com)). If you're on linux it should work out of the box, if the mappings are incorrect you can file a bug report and I'll see what I can do.
+First of if you're on windows, your gamepad has to work with XInput (Microsoft's API for gamepads), basically it has to be an xbox gamepad or mimic one. If you're using a dualshock you'll have to use a special tool, which mimics an xbox controller (e.g. [DS4 Tool](https://ds4tool.com), [DS4Windows](http://ds4windows.com)). If you're on linux it should work out of the box, if the mappings are incorrect you can file a bug report and I'll see what I can do.
 
 **Does this work on macOS?**
 
