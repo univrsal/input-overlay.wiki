@@ -48,7 +48,7 @@ There's a video explaining (I lied, it's not done yet :P) all current features o
 ### Contact
 You can reach me over
 - [email](mailto:universailp@web.de)
-- [twitter](twitter.com/univrsal_)
+- [twitter](https://twitter.com/univrsal_)
 - Here on github
-- [OBS forums](obsproject.com/forum/members/universallp.53146/)
+- [OBS forums](https://obsproject.com/forum/members/universallp.53146/)
 - Discord/the OBS Discord (universal#8427).
