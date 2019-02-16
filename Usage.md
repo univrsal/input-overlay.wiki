@@ -79,7 +79,6 @@ You can now add, modify and remove elements with the controls on the right. Thes
 - Gamepad analog stick
 - Gamepad trigger
 - Gamepad ID
-- Text
 - Gamepad D-Pad
 
 Most of them are pretty straightforward: Select the subregion of the unpressed texture and fill out the information on the left. Here are all explanations for the properties of each type:
@@ -103,15 +102,6 @@ You can choose whether this trigger will represent the left or the right trigger
 
 #### Gamepad ID
 This one is self explanatory. It will show which player is using this gamepad. You select the texture with Player one being selected and then next to it in order (with a 3 pixel gap in between each): Player 2, 3, 4.
-
-#### Text
-For this one you don't have to select any texture part. Just type in any text you'd like to display and the format for it, which is also explained in the program:
-- %w will turn into the amount the scroll wheel has been scrolled up or down
-- %l will turn into the amount of left mouse clicks
-- %r will turn into the amount of right mouse clicks
-- %m will turn into the amount of middle mouse clicks
-- %x will turn into the global mouse position x
-- %y will turn into the global mouse position y
 
 "Reset numbers frequently" means that for example the left click counter will be reset once anything, but the left mouse button was clicked. This applies to all mouse button counters.
 
