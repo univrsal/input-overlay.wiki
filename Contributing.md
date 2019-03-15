@@ -1,10 +1,14 @@
-There's a reason that this is an open source project: You can (and I encourage you to) contribute.
+There's a reason that this is an open source project (other than the fact that I'm required by obs-studio's licence :P): You can (and I encourage you to) contribute.
 Whatever it is, as long as you feel it would add to this project, you can help the development of this project and submit your contributions.
 Since I started this project over a year ago it has increased quite in size, so any helping hand would be definitely be welcome.
 
 ## Developing
 If you know C/C++ or feel like you want to learn it and need something to motivate you, you are welcome to fork this project and submit any improvements you made. If you need help on how to setup obs-studio in Visual Studio or on linux, feel free to ask me and I'll try to help you out.
 
+The project is devided up into three programs
+- [io-obs](https://github.com/univrsal/input-overlay/tree/master/io-obs) - The plugin
+- [io-cct](https://github.com/univrsal/input-overlay/tree/master/io-cct) - The config creation tool
+- [io-client](https://github.com/univrsal/input-overlay/tree/master/io-client) - The headless client software
 ## Translating
 The plugin has already been translated at least partially by a couple of different people:
 - JellyBrick (Korean)
