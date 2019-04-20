@@ -35,8 +35,11 @@ Unless it's very trivial I don't plan on adding anything after 5.0. You can stil
 
 **Why doesn't my gamepad work?**
 
-First of if you're on windows, your gamepad has to work with XInput (Microsoft's API for gamepads), basically it has to be an xbox gamepad or mimic one. If you're using a dualshock you'll have to use a special tool, which mimics an xbox controller (e.g. [DS4 Tool](https://ds4tool.com), [DS4Windows](http://ds4windows.com)). If you're on linux it should work out of the box, if the mappings are incorrect you can file a bug report and I'll see what I can do.
+First of if you're on windows, your gamepad has to work with XInput (Microsoft's API for gamepads), basically it has to be an xbox gamepad or mimic one. If you're using a dualshock you'll have to use a special tool, which mimics an xbox controller (e.g. [DS4 Tool](https://ds4tool.com), [DS4Windows](http://ds4windows.com)). If you're on linux it should work out of the box, if the mappings are incorrect you can go (inside obs) to Tools > input-overlay settings > Gamepad bindings:
 
+![cfg](https://i.imgur.com/QnD6YSU.png)
+
+This dialog let's you configure the bindings for each gamepad button. It's using xbox gamepad buttons, but you can just replace Y with a triangle, X with a square etc. to create a dualshock overlay.
 **Does this work on macOS?**
 
 Yes and no. The only dependency I use is compatible with macOS, but I can not develop for that platform, since I do not own a device to compile and test this project.
