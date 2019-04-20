@@ -11,13 +11,13 @@ Now create a new input-overlay source, and provide the source with both the text
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
 
 ### Gamepad Overlay
-The gamepad overlay offers two additional configuration options. "Gamepad id" and "dead zones". If you're on linux there won't be any deadzone options, because linux doesn't capture the input as precise as windows.
+The gamepad overlay offers two additional configuration options. "Gamepad id" and "dead zones".
 
 #### Gamepad id
 is the specific gamepad of which you want the input to be displayed. Since there can be more than one gamepad connected to a computer, you'll have to decide which one to use. "0" means Player 1, "1" means Player 2, and so on.
 
 #### Left stick deadzone / Right stick deadzone
-On windows the movement of the analog sticks is captured very precisely (a value roughly between -32000 and 32000), which means that even the slightest movement will be displayed. Additionally cheaper or older gamepads tend to report movement, even though the analog stick has not been touched. With the dead zone value you can specify a radius in which movement will be ignored, though too high values are not recommended.
+The movement of the analog sticks is captured very precisely (a value roughly between -32000 and 32000), which means that even the slightest movement will be displayed. Additionally cheaper or older gamepads tend to report movement, even though the analog stick has not been touched. With the dead zone value you can specify a radius in which movement will be ignored, though too high values are not recommended.
 
 ### Mouse overlay
 If you use a mouse overlay with movement enabled, you'll be presented with additional options:
