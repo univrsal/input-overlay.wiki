@@ -42,6 +42,8 @@ This specifies a region in which mouse movements will be ignored. So you can fil
 ## input-history
 
 ## Remote connection
+**Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
+
 The remote connection allows you to connect multiple computers with input-overlay and display their input on stream. For this you'll have to configure input-overlay first, though:
 1. Go to ``Tools`` at the top of obs-studio
 2. Click on ``input-overlay configuration``
@@ -110,4 +112,4 @@ As it is explained in the program you have to select the Texture that shows the 
 
 ***
 
-That's all there's to the different element types.
+That's all there is to the different element types.
