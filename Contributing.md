@@ -24,4 +24,4 @@ If you're reading this and version 5.0 has not been released yet you are in luck
 Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), if you do not have github, you can try the obs forums or any other methods of [contacting](../wiki#Contact) me.
 
 ## Submitting overlays
-If you've made a preset and are willing to give it out under the Mozilla Public Licence 2.0, you can send it my way over any [contact method](../wiki#Contact) you want.
+If you've made a preset and are willing to give it out under the GNU General Public License v2.0, you can send it my way over any [contact method](../wiki#Contact) you want.
