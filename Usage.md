@@ -2,7 +2,7 @@ As for most content, there are videos about this topic, so if you don't like rea
 
 ## input-overlay
 This new source type takes an image and a config file to visualize the current state of different input devices.
-First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./io-cct). For this test I'll use ``wasd.zip``.
+First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use ``wasd.zip``.
 
 Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
 
