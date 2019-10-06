@@ -9,6 +9,8 @@ First of: There are video tutorials, if they are more to your liking you can wat
 
 ***
 ### Linux
+Note: If you have access to the AUR, you can install the plugin via the package [obs-input-overlay-bin](https://aur.archlinux.org/packages/obs-input-overlay-bin/)
+
 2. Unzip the plugin
 3. Create an ``input-overlay`` folder in ``~/.config/obs-studio/plugins``: ``mkdir -p ~/.config/obs-studio/plugins/input-overlay``
 4. Copy the contents of ``plugin`` into the newly created folder
