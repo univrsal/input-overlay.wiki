@@ -9,6 +9,7 @@
   - [input-history](Creating-presets#input-history)
 - [Contributing](Contributing)
   - [Developing](Contributing#Developing)
+    - [Compiling](Compiling)
   - [Translating](Contributing#Translating)
   - [Feature requests](Contributing#feature-requests)
   - [Bug reports](Contributing#bug-reports)
