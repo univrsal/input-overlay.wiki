@@ -9,7 +9,7 @@ Since this plugin is designed to be compiled alongside obs-studio (For easier de
 After that you should have a folder called 'obs-studio' with a subfolder called 'plugins' simply clone this repository into the 'plugins' folder:
 ``git clone --recursive https://github.com/univrsal/input-overlay.git``
 (If you want to compile the currently stable release, run ``git checkout legacy``)
-Now edit the ``CMakeLists.txt`` in the plugin folder and append ``add_subdirectory(input-overlay``.
+Now edit the ``CMakeLists.txt`` in the plugin folder and append ``add_subdirectory(input-overlay)``.
 
 On Windows you now have to open CMake again and point the variables to the correct paths:
 - ``NETLIB_INCLUDE_DIR`` to ``input-overlay/netlib/include``
