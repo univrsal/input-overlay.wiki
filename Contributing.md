@@ -1,4 +1,4 @@
-There's a reason that this is an open source project (other than the fact that I'm required by obs-studio's licence :P): You can (and I encourage you to) contribute.
+There's a reason that this is an open source project (other than the fact that I'm required by obs-studio's license :P): You can (and I encourage you to) contribute.
 Whatever it is, as long as you feel it would add to this project, you can help the development of this project and submit your contributions.
 Since I started this project over a year ago it has increased quite in size, so any helping hand would be definitely be welcome.
 
