@@ -41,9 +41,10 @@ First of if you're on windows, your gamepad has to work with XInput (Microsoft's
 ![cfg](https://i.imgur.com/QnD6YSU.png)
 
 This dialog let's you configure the bindings for each gamepad button. It's using xbox gamepad buttons, but you can just replace Y with a triangle, X with a square etc. to create a dualshock overlay.
+
 **Does this work on macOS?**
 
-Yes and no. The only dependency I use is compatible with macOS, but I can not develop for that platform, since I do not own a device to compile and test this project.
+Yes and no. The only dependency I use is compatible with macOS, but I currently do not have the time to port it to macOS.
 
 **How does this feature work?**
 There's a video explaining (I lied, it's not done yet :P) all current features of 5.0, I encourage you to watch it and if you still have questions feel free to ask me.
