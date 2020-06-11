@@ -24,4 +24,21 @@ On linux for the master branch the paths are automatically set, for legacy, you'
 Now you can open your obs-studio solution in Visual studio and compile obs-studio with inpu-overlay, or if you're on linux you can open the project in QtCreator or build it directly over the command line:
 ``make -j<jobs> && make install`` where ``<jobs>`` is usually the amount of CPU cores. This command has to be run in the build directory you made when following the build instructions for linux.
 
-If you run into issues with libraries on linux, you can compile/install [netlib](https://github.com/univrsal/netlib) and [libuiohook](https://github.com/univrsal/libuiohook) yourself and replace the paths with your own binaries.
+If you run into issues with libraries on linux, you can compile/install [netlib](https://github.com/univrsal/netlib) and [libuiohook](https://github.com/kwhat/libuiohook) yourself and replace the paths with your own binaries.
+
+Note that libuiohook provides nightly builds in the 1.2 branch, which you can get [here](https://github.com/kwhat/libuiohook/actions/runs/117016774).
+
+## Building io-client
+This tool only requires [netlib](https://github.com/univrsal/netlib) and libuiohook. The former is currently included in the repository and therefore doesn't have to be installed. Compiling should only be the usual steps for cmake:
+```cd io-client && mkdir build && cd build
+cmake ..
+make -j8
+```
+Or create a Visual Studio solution on windows.
+
+## Building io-cct
+You will need SDL2, SDL2_Image and SDL2_TTF. If you are on linux make sure that the correct packages for that are installed, for windows you can get the MSCV development binaries here:
+- [SDL2](https://www.libsdl.org/download-2.0.php)
+- [SDL2_image](https://www.libsdl.org/projects/SDL_image/)
+- [SDL2_ttf](https://www.libsdl.org/projects/SDL_ttf/)
+When configuring the project with cmake point the missing paths to the *.lib files and the include directory.
