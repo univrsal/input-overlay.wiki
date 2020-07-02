@@ -1,7 +1,7 @@
 First of: There are video tutorials, if they are more to your liking you can watch them [here](WIP).
 
-1. Get the latest [release](https://github.com/univrsal/input-overlay/releases/tag/v4.7.4):
-![Release page](https://i.imgur.com/W6FCHqo.png)
+1. Get the latest [release](https://github.com/univrsal/input-overlay/releases/latest):
+![Release page](https://i.imgur.com/YTReVqe.png)
 ***
 ### Windows
 2. Extract the contents of the folder ``plugin`` inside the zip file to the obs-studio installation directory:
