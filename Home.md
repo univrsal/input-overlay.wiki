@@ -1,5 +1,5 @@
 # input-overlay wiki
-## This wiki is work in progress, so if you see any mention of videos without any links, chances are they don't exist, yet.
+## This wiki is work in progress, so if you see any mention of videos without any links, chances are they don't exist, yet. Some features mentioned here are also not implemented in the current release.
 
 ### Contents
 - [Installation](./Installation)
@@ -53,7 +53,6 @@ There's a video explaining (I lied, it's not done yet :P) all current features o
 ### Contact
 You can reach me over
 - [email](mailto:universailp@web.de)
-- [twitter](https://twitter.com/univrsal_)
 - Here on github
 - [OBS forums](https://obsproject.com/forum/members/universallp.53146/)
 - Discord/the OBS Discord (universal#8427).
