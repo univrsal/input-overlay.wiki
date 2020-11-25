@@ -10,7 +10,6 @@
   - [io-cct](./Usage#io-cct)
 - [Creating presets](Creating-presets)
   - [input-overlay](Creating-presets#input-overlay)
-  - [input-history](Creating-presets#input-history)
 - [Contributing](Contributing)
   - [Developing](Contributing#Developing)
   - [Translating](Contributing#Translating)
