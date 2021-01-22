@@ -6,9 +6,10 @@ Since I started this project over a year ago it has increased quite in size, so 
 If you know C/C++ or feel like you want to learn it and need something to motivate you, you are welcome to fork this project and submit any improvements you made. If you need help on how to setup obs-studio in Visual Studio or on linux, feel free to ask me and I'll try to help you out. There's also a page on [compiling](../Compiling) Input Overlay.
 
 The project is devided up into three programs
-- [io-obs](https://github.com/univrsal/input-overlay/tree/master/io-obs) - The plugin
-- [io-cct](https://github.com/univrsal/input-overlay/tree/master/io-cct) - The config creation tool
-- [io-client](https://github.com/univrsal/input-overlay/tree/master/io-client) - The headless client software
+- [io-obs](https://github.com/univrsal/input-overlay/tree/master/projects/plugin) - The plugin
+- [io-cct](https://github.com/univrsal/input-overlay/tree/master/projects/cct) - The config creation tool 
+   - [io-cct web version](https://github.com/univrsal/input-overlay/tree/master/docs/cct)
+- [io-client](https://github.com/univrsal/input-overlay/tree/master/projects/client) - The headless client software
 ## Translating
 The plugin has already been translated at least partially by a couple of different people:
 - JellyBrick (Korean)
