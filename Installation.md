@@ -1,19 +1,19 @@
-First of: There are video tutorials, if they are more to your liking you can watch them [here](WIP).
+![img](https://obsproject.com/forum/attachments/1620472896096-png.70874/)
+## Windows
 
-1. Get the latest [release](https://github.com/univrsal/input-overlay/releases/latest):
-![Release page](https://i.imgur.com/YTReVqe.png)
-***
-### Windows
-2. Extract the contents of the folder ``plugin`` inside the zip file to the obs-studio installation directory:
+Your best bet is to download the installer (Number 1 in the picture), it'll take care of everything (except if you installed obs studio to a custom location you might have to check that the path is correct in the installer). You can also install it manually via the zip archive (Number 2 in the picture). Inside it is a folder called "plugin" The contents of that folder need to go in the root folder of your obs installation:
+
 ![Installation](https://i.imgur.com/77Pj6yG.png)
 
-***
-### Linux
-Note: If you have access to the AUR, you can install the plugin via the package [obs-input-overlay-bin](https://aur.archlinux.org/packages/obs-input-overlay-bin/)
+Please note:
 
-2. Install [libuiohook](https://github.com/kwhat/libuiohook)
-3. Unzip the plugin
-4. Create an ``input-overlay`` folder in ``~/.config/obs-studio/plugins``: ``mkdir -p ~/.config/obs-studio/plugins/input-overlay``
-5. Copy the contents of ``plugin`` into the newly created folder
-***
-Extract the folder "presets" to a place, where you can find it again and you're done
+If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the Visual C++ 2019 Redistributable installed. You can get it here.
+The plugin does not and will not work with Streamlabs OBS!
+(Windows only) Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
+## Linux
+
+If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" into `~/.config/obs-studio/plugins` (you might need to create that path).
+
+For Arch-based linux distros:
+
+You can install the plugin via the AUR using the package obs-input-overlay-bin maintained by networkjanitor (currently out of date).
