@@ -3,7 +3,7 @@
 - [Installation](./Installation)
 - [Usage](./Usage)
   - [input-overlay](./Usage#input-overlay)
-  - [input-history](./Usage#input-history)
+  - [WebSocket Server](./Usage#wss)
   - [Remote connection](./Usage#remote-connection)
   - [io-cct](./Usage#io-cct)
 - [Creating presets](Creating-presets)
