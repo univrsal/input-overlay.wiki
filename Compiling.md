@@ -66,28 +66,3 @@ On linux you can do the process through the terminal:
 ```
 cd input-overlay && mkdir build && cmake .. -DENABLE_TOOL=OFF -DENABLE_PLUGIN=OFF && make -j8
 ```
-
-## Building io-cct
-You will need SDL2, SDL2_Image and SDL2_TTF. If you are on linux make sure that the correct packages for that are installed, for windows you can get the VC development binaries here. Just look for ``SDL2-devel-2.*.*-VC.zip``, ``SDL2_image-devel-2.*.*-VC.zip`` and ``SDL2_ttf-devel-2.*.*-VC.zip`` (unzip them somewhere and use the path when configuring in CMake gui):
-- [SDL2](https://www.libsdl.org/download-2.0.php)
-- [SDL2_image](https://www.libsdl.org/projects/SDL_image/)
-- [SDL2_ttf](https://www.libsdl.org/projects/SDL_ttf/)
-
-Open CMake gui and set the following options.
-- "where is the source code": To the input-overlay repository
-- "where to build the binaries": The folder where you want the binaries to be build (usually a folder called "build" in the repository folder)
-
-Click configure (ignore any errors, we'll fix them now), then add the following entries (Replace **{VERSION}** with the latest SDL2, SDL2_Image and SDL2_ttf version):
-- "SDL2_INCLUDE_DIRS", Type: PATH, Value: "{SDL2_VC_PATH}\SDL2-{VERSION}\include" `
-- "SDL2TTF_INCLUDE_DIRS", Type: "{SDL2_TTF_VC_PATH}\SDL2_ttf-{VERSION}\include" `
-- "SDL2IMAGE_INCLUDE_DIRS", Type: PATH: "{SDL2_IMAGE_VC_PATH}\SDL2_image-{VERSION}\include" `
-- "SDL2_LIBRARIES", Type: FILEPATH, Value: "{SDL2_VC_PATH}\SDL2-{VERSION}\lib\x64\SDL2.lib" `
-- "SDL2TTF_LIBRARIES", Type: FILEPATH, Value: "{SDL2_TTF_VC_PATH}\SDL2_ttf-{VERSION}\lib\x64\SDL2_ttf.lib" `
-- "SDL2IMAGE_LIBRARIES", Type: FILEPATH, Value: "{SDL2_IMAGE_VC_PATH}\SDL2_image-{VERSION}\lib\x64\SDL2_image.lib" ..
-
-Now click configure then generate and finally open project.
-
-On linux you can do the process through the terminal:
-```
-cd input-overlay && mkdir build && cmake .. -DENABLE_CLIENT=OFF -DENABLE_PLUGIN=OFF && make -j8
-```
