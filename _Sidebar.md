@@ -1,7 +1,7 @@
 - [Installation](./Installation)
 - [Usage](./Usage)
   - [input-overlay](./Usage#input-overlay)
-  - [WebSocket Server](./Usage#WebSocket Server)
+  - [WebSocket Server](./Usage#WebSocket-Server)
   - [Remote connection](./Usage#remote-connection)
   - [io-cct](./Usage#io-cct)
 - [Creating presets](Creating-presets)
