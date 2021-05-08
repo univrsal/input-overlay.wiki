@@ -7,7 +7,6 @@
   - [Remote connection](./Usage#remote-connection)
   - [io-cct](./Usage#io-cct)
 - [Creating presets](Creating-presets)
-  - [input-overlay](Creating-presets#input-overlay)
 - [Contributing](Contributing)
   - [Developing](Contributing#Developing)
   - [Translating](Contributing#Translating)
