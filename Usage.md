@@ -2,7 +2,7 @@ As for most content, there are videos about this topic, so if you don't like rea
 
 ## input-overlay
 This new source type takes an image and a config file to visualize the current state of different input devices.
-First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use ``wasd.zip``.
+First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
 
 Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
 
@@ -11,13 +11,13 @@ Now create a new input-overlay source, and provide the source with both the text
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
 
 ### Gamepad Overlay
-The gamepad overlay offers two additional configuration options. "Gamepad id" and "dead zones".
+The gamepad overlay requires the selection of a gamepad. After connecting a supported gamepad, click on "Reload gamepads" and then pick the device in "Gamepad id" combobox. If your device doesn't show up make sure that you
+- Enabled the gamepad hook in the configuration dialog
+- Use the correct hook type
 
-#### Gamepad id
-is the specific gamepad of which you want the input to be displayed. Since there can be more than one gamepad connected to a computer, you'll have to decide which one to use. "0" means Player 1, "1" means Player 2, and so on.
+![img](https://i.imgur.com/815VaqG.png)
 
-#### Left stick deadzone / Right stick deadzone
-The movement of the analog sticks is captured very precisely (a value roughly between -32000 and 32000), which means that even the slightest movement will be displayed. Additionally cheaper or older gamepads tend to report movement, even though the analog stick has not been touched. With the dead zone value you can specify a radius in which movement will be ignored, though too high values are not recommended.
+On Windows you can choose between XInput and DirectInput. XInput is preferred as it is more reliable, but DirectInput is required for most gamepads that aren't XBox gamepads.
 
 ### Mouse overlay
 If you use a mouse overlay with movement enabled, you'll be presented with additional options:
@@ -30,26 +30,28 @@ This option is very useful, since mouse movement is only really interesting when
 
 So first of if you do play in full screen, you can assume that horizontal center is ``Screen Width / 2`` and vertical center is ``Screen height / 2``. If that doesn't work you'll have to use the second method.
 
-If you do not play in full screen or using the screen size didn't work, you can use this method. Start the program called ``demo_hook.exe`` (There's also a linux version), which is located inside the "util" folder in the release zip archive. On windows I'd recommend you hold Shift and then right click somewhere inside the folder (Not on any file) and then click on ``Open PowerShell window here``. Then type ``demo_hook.exe`` and press enter, that way the command line will stay open even after the program has closed. After you've started it enter your game and move your mouse around for a while. Then press Escape, which will close the program. Now after you leave the game the command line will be full of input which looks like this:
+If you do not play in full screen or using the screen size didn't work, you can use this method. Start the program called ``demo_hook.exe`` (There's also a linux version), which you can get [here](https://gnu.cat/ulb.zip). On windows I'd recommend you hold Shift and then right click somewhere inside the folder (Not on any file) and then click on ``Open PowerShell window here``. Then type ``demo_hook.exe`` and press enter, that way the command line will stay open even after the program has closed. After you've started it enter your game and move your mouse around for a while. Then press Escape, which will close the program. Now after you leave the game the command line will be full of input which looks like this:
 
 ``id=9,when=0,mask=0x0,x=581,y=475,button=0,clicks=0``
 
-Now what we're interested in are the values ``x=581`` and ``y=475``. Everytime you move your mouse in the game the game will put it back to the center of the game screen. So there should now be a lot of lines which all contain roughly the same x and y values. Take the one that appears the most and put the x values as ``horizontal center`` and the y values as ``vertical center``. If you have to screens you can also leave the program running on the second screen so you can monitor the values while in game.
+Now what we're interested in are the values ``x=581`` and ``y=475``. Every time you move your mouse in the game the game will put it back to the center of the game screen. So there should now be a lot of lines which all contain roughly the same x and y values. Take the one that appears the most and put the x values as ``horizontal center`` and the y values as ``vertical center``. If you have to screens you can also leave the program running on the second screen so you can monitor the values while in game.
 
 #### Mouse deadzone
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
 ## input-history
+This source does no longer exist and is replaced by the WebSocket server feature, which makes input events available to the Browser source. This way inputs can be visualized with the freedom of CSS Animations and JavaScript. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) file showing the basics of that feature.
 
 ## Remote connection
 **Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
 
 The remote connection allows you to connect multiple computers with input-overlay and display their input on stream. For this you'll have to configure input-overlay first, though:
 1. Go to ``Tools`` at the top of obs-studio
-2. Click on ``input-overlay configuration``
-3. Check ``Enable remote connection``
-4. Specify which port to use for network communication (default is fine)
-5. Restart obs-studio
+2. Click on ``input-overlay settings``
+3. Open the ``Remote connection`` tab
+4. Check ``Enable remote connection``
+5. Specify which port to use for network communication (default is fine)
+6. Restart obs-studio
 
 Now you'll have to start the client software on all devices that you want to connect. The client software can be found in the "util" folder inside the release zip. To start it provide it with the following arguments:
 
@@ -64,10 +66,9 @@ Now if the connection has been established, you can choose which overlay source 
 If anything went wrong, you can enable logging in the input-overlay configuration and check the log for more information.
 
 ## io-cct
-### Note: This program will be released alongside version five since it's made for the new config system
-This program lets you create config files for overlays. You can download the most recent version of it along the [latest release](https://github.com/univrsal/input-overlay/releases). Once you opened it, just provide it with an existing or new config path and a valid image file:
+This program lets you create config files for overlays. You can access it [here](https://univrsal.github.io/input-overlay/cct/). Once you opened it, just provide it with an existing or new config path and a valid image file:
 
-![iocct](https://i.imgur.com/X39dmBp.png)
+![iocct](https://i.imgur.com/M6uZzgU.png)
 
 Click OK and you can start editing/creating. The controls are:
 - Left click select top most element
