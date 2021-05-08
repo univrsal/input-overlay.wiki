@@ -7,8 +7,7 @@ If you know C/C++ or feel like you want to learn it and need something to motiva
 
 The project is devided up into three programs
 - [io-obs](https://github.com/univrsal/input-overlay/tree/master/projects/plugin) - The plugin
-- [io-cct](https://github.com/univrsal/input-overlay/tree/master/projects/cct) - The config creation tool 
-   - [io-cct web version](https://github.com/univrsal/input-overlay/tree/master/docs/cct)
+- [io-cct](https://github.com/univrsal/input-overlay/tree/master/docs/cct) - The config creation tool 
 - [io-client](https://github.com/univrsal/input-overlay/tree/master/projects/client) - The headless client software
 ## Translating
 The plugin has already been translated at least partially by a couple of different people:
@@ -18,11 +17,8 @@ The plugin has already been translated at least partially by a couple of differe
 
 but there're still many languages left and new additions to be added to existing translations, so if you want to help out you can improve existing translations or add new languages by submitting a pull request, or if you don't have github contact me and I'll figure something out.
 
-## Feature requests
-If you're reading this and version 5.0 has not been released yet you are in luck. I still accept feature requests until I'm done with this release. After that I will decide on each suggestion if I have the time and motivation to implement it.
-
 ## Bug reports
-Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), if you do not have github, you can try the obs forums or any other methods of [contacting](../wiki#Contact) me.
+Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), **make sure to fill out the template or your issue will be closed**, if you do not have github, you can try the obs forums or any other methods of [contacting](../wiki#Contact) me.
 
 ## Submitting overlays
-If you've made a preset and are willing to give it out under the GNU General Public License v2.0, you can send it my way over any [contact method](../wiki#Contact) you want.
+If you've made a preset and are willing to give it out under the [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), you can send it my way over any [contact method](../wiki#Contact) you want.
