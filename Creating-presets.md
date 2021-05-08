@@ -1,4 +1,3 @@
-## input-overlay
 Overlays consist of two parts:
 - The texture image
 - The config file
