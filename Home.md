@@ -1,6 +1,4 @@
 # input-overlay wiki
-## This wiki is work in progress, so if you see any mention of videos without any links, chances are they don't exist, yet. Some features mentioned here are also not implemented in the current release.
-
 ### Contents
 - [Installation](./Installation)
 - [Usage](./Usage)
@@ -33,25 +31,17 @@ Generally the answer is no. I made a tool, which you can use to create your own 
 
 Unless it's very trivial I don't plan on adding anything after 5.0. You can still submit a request, although I can't guarantee anything.
 
-**Why doesn't my gamepad work?**
-
-First of if you're on windows, your gamepad has to work with XInput (Microsoft's API for gamepads), basically it has to be an xbox gamepad or mimic one. If you're using a dualshock you'll have to use a special tool, which mimics an xbox controller (e.g. [DS4 Tool](https://ds4tool.com), [DS4Windows](http://ds4windows.com)). If you're on linux it should work out of the box, if the mappings are incorrect you can go (inside obs) to Tools > input-overlay settings > Gamepad bindings:
-
-![cfg](https://i.imgur.com/QnD6YSU.png)
-
-This dialog let's you configure the bindings for each gamepad button. It's using xbox gamepad buttons, but you can just replace Y with a triangle, X with a square etc. to create a dualshock overlay.
-
 **Does this work on macOS?**
 
-Yes and no. The only dependency I use is compatible with macOS, but I currently do not have the time to port it to macOS.
+Yes and no. The only dependency I use is compatible with macOS, but I won't spend any time myself on porting it.
 
-**How does this feature work?**
-There's a video explaining (I lied, it's not done yet :P) all current features of 5.0, I encourage you to watch it and if you still have questions feel free to ask me.
+**How does this (insert feature) work?**
+You can either look it up on this wiki or watch the respective video (Usually linked on the accompanying wiki page)
 
 ***
 ### Contact
 You can reach me over
-- [email](mailto:universailp@web.de)
+- [email](mailto:uni@vrsal.de)
 - Here on github
 - [OBS forums](https://obsproject.com/forum/members/universallp.53146/)
 - Discord/the OBS Discord (universal#8427).
