@@ -39,7 +39,7 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 #### Mouse deadzone
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
-## input-history
+## WebSocket Server
 This source does no longer exist and is replaced by the WebSocket server feature, which makes input events available to the Browser source. This way inputs can be visualized with the freedom of CSS Animations and JavaScript. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) file showing the basics of that feature.
 
 ## Remote connection
