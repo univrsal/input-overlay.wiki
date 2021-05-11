@@ -5,11 +5,11 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 
 ![Installation](https://i.imgur.com/77Pj6yG.png)
 
-Please note:
+### Please note:
 
-If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the Visual C++ 2019 Redistributable installed. You can get it here.
-The plugin does not and will not work with Streamlabs OBS!
-(Windows only) Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
+- If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_. You can get them here.
+- The plugin _**does not and will not work with Streamlabs OBS**_!
+- Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
 ## Linux
 
 If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" into `~/.config/obs-studio/plugins` (you might need to create that path).
