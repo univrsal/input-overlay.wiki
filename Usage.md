@@ -1,5 +1,3 @@
-As for most content, there are videos about this topic, so if you don't like reading you can watch them instead.
-
 ## input-overlay
 This new source type takes an image and a config file to visualize the current state of different input devices.
 First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
