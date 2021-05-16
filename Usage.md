@@ -64,6 +64,8 @@ Now if the connection has been established, you can choose which overlay source 
 If anything went wrong, you can enable logging in the input-overlay configuration and check the log for more information.
 
 ## io-cct
+[Video Tutorial](https://www.youtube.com/watch?v=BdJ8OM353qM)
+
 This program lets you create config files for overlays. You can access it [here](https://univrsal.github.io/input-overlay/cct/). Once you opened it, just provide it with an existing or new config path and a valid image file:
 
 ![iocct](https://i.imgur.com/M6uZzgU.png)
