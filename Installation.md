@@ -1,10 +1,15 @@
 ![img](https://obsproject.com/forum/attachments/1620472896096-png.70874/)
+### 1: Windows installer
+### 2: Manual install files for Windows
+### 3: Debian installer and files for manual installation on linux
+
 ## Windows
 
 Your best bet is to download the installer (Number 1 in the picture), it'll take care of everything (except if you installed obs studio to a custom location you might have to check that the path is correct in the installer). You can also install it manually via the zip archive (Number 2 in the picture). Inside it is a folder called "plugin" The contents of that folder need to go in the root folder of your obs installation:
 
 ![Installation](https://i.imgur.com/77Pj6yG.png)
 
+**Don't forget to get the presets if you want to use them**
 ### Please note:
 
 - If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_. You can get them here.
@@ -12,8 +17,10 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 - Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
 ## Linux
 
-If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" into `~/.config/obs-studio/plugins` (you might need to create that path).
+If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" from the zip (Number 3 in the screenshot) into `~/.config/obs-studio/plugins` (you might need to create that path).
 
 For Arch-based linux distros:
 
 You can install the plugin via the AUR using the package obs-input-overlay-bin maintained by networkjanitor (currently out of date).
+
+**Don't forget to get the presets if you want to use them**
