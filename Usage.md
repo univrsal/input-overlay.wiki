@@ -1,10 +1,10 @@
 ## input-overlay
 This new source type takes an image and a config file to visualize the current state of different input devices.
-First grab yourself a preset from the ``presets`` folder you extracted during the installation. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
+First grab yourself a preset from the presets zip archive, which is provided on the release page. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
 
 Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
 
-![obs](https://i.imgur.com/Ox65c5D.png)
+![obs](https://i.imgur.com/AxzIxqm.png)
 
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
 
