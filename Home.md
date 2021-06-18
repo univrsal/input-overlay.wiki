@@ -37,7 +37,12 @@ Yes and no. The only dependency I use is compatible with macOS, but I won't spen
 **How does this (insert feature) work?**
 You can find explanations for the entire plugin on this wiki.
 
+**Where are the keycodes?**
+Generally you should use [io-cct](./Usage#io-cct) which will find the keycode for you, otherwise they're here:
+- [Keyboard](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L137)
+- [Mouse](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L393)
 ***
+
 ### Contact
 You can reach me over
 - [email](mailto:uni@vrsal.de)
