@@ -1,9 +1,11 @@
 ## input-overlay
 
+This new source type takes an image and a config file to visualize the current state of different input devices.
+First grab yourself a preset from the presets zip archive, which is provided on the release page.
+
 ![presets](https://i.imgur.com/HWVS8jR.png)
 
-This new source type takes an image and a config file to visualize the current state of different input devices.
-First grab yourself a preset from the presets zip archive, which is provided on the release page. There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
+There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
 
 Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
 
@@ -13,7 +15,7 @@ That's it. Unless you chose a mouse or gamepad overlay, there's no further confi
 
 ### Gamepad Overlay
 The gamepad overlay requires the selection of a gamepad. After connecting a supported gamepad, click on "Reload gamepads" and then pick the device in "Gamepad id" combobox. If your device doesn't show up make sure that you
-- Enabled the gamepad hook in the configuration dialog
+- Enabled the gamepad hook in the [configuration dialog](https://i.imgur.com/WBUxQu4.png)
 - Use the correct hook type
 
 ![img](https://i.imgur.com/815VaqG.png)
@@ -58,7 +60,7 @@ Now you'll have to start the client software on all devices that you want to con
 
 ``io_client.exe <server ip> <client name> <port>``
 
-Run the program with no arguments to see the whole list. The server IP will be shown in the configuration screen of obs-studio (On linux you'll have to find it out over other methods ``$ ip addr`` or ``$ ipconfig``). This is the local IP address of the computer that runs obs-studio.
+Run the program with no arguments to see the whole list. The server IP will be shown in the [configuration screen](https://i.imgur.com/WBUxQu4.png) of obs-studio (On linux you'll have to find it out over other methods ``$ ip addr`` or ``$ ipconfig``). This is the local IP address of the computer that runs obs-studio.
 
 Now if the connection has been established, you can choose which overlay source the input of which client:
 
