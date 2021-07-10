@@ -10,7 +10,6 @@
   - [Developing](Contributing#Developing)
     - [Compiling](Compiling)
   - [Translating](Contributing#Translating)
-  - [Feature requests](Contributing#feature-requests)
   - [Bug reports](Contributing#bug-reports)
   - [Submitting overlays](Contributing#submitting-overlays)
 - [FAQ](../wiki#FAQ)
