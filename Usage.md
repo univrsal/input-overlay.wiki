@@ -43,7 +43,7 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
 ## WebSocket Server
-This source does no longer exist and is replaced by the WebSocket server feature, which makes input events available to the Browser source. This way inputs can be visualized with the freedom of CSS Animations and JavaScript. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) file showing the basics of that feature.
+The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) file showing the basics of that feature.
 
 ## Remote connection
 **Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
