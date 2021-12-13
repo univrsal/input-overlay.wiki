@@ -10,7 +10,7 @@ So here are some specifications:
 
 Before you start you should make sure which types of elements you need, because some have additional specifications. Take a look at element descriptions over at [io-cct](Usage#io-cct) to find out what those are.
 
-Generally buttons work like this: They are either pressed or unpressed (duh). The pressed texture is always at the top in the texture atlas and below it with the same size and with a three pixel gap is the pressed texture.
+Generally buttons work like this: They are either pressed or unpressed (duh). The unpressed texture is always at the top in the texture atlas and below it with the same size and with a three pixel gap is the pressed texture.
 
 ![img](https://i.imgur.com/ZvcVJyr.png)
 
