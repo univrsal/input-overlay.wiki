@@ -19,8 +19,8 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 
 If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" from the zip (Number 3 in the screenshot) into `~/.config/obs-studio/plugins` (you might need to create that path).
 
-For Arch-based linux distros:
+**For Arch-based linux distros:**
 
-You can install the plugin via the AUR using the package obs-input-overlay-bin maintained by networkjanitor (currently out of date).
+You should be able to install the plugin via the [AUR](https://aur.archlinux.org/packages/?O=0&SeB=nd&K=input+overlay&outdated=&SB=n&SO=a&PP=50&do_Search=Go).
 
 **Don't forget to get the presets if you want to use them**
