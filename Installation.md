@@ -1,7 +1,8 @@
-![img](https://obsproject.com/forum/attachments/1620472896096-png.70874/)
+![img](https://i.imgur.com/oqrqnTX.png)
 ### 1: Windows installer
 ### 2: Manual install files for Windows
-### 3: Debian installer and files for manual installation on linux
+### 3: Preset files **_YOU NEED THESE UNLESS YOU HAVE MADE YOUR OWN PRESET_**
+### 4: Debian installer and files for manual installation on linux
 
 ## Windows
 
@@ -17,7 +18,7 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 - Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
 ## Linux
 
-If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" from the zip (Number 3 in the screenshot) into `~/.config/obs-studio/plugins` (you might need to create that path).
+If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" from the zip (Number 4 in the screenshot) into `~/.config/obs-studio/plugins` (you might need to create that path).
 
 **For Arch-based linux distros:**
 
