@@ -45,7 +45,10 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
 ## WebSocket Server
-The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) file showing the basics of that feature.
+![screenshot](https://i.imgur.com/lHeT4kZ.png)
+
+The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) and an [input-history](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/input-history-windows-keyboard.html) preset. file showing the basics of that feature.
+For this to work you have to enable the WebSocket server in the input-overlay settings dialog, which is located in the Tools menu at the top of the OBS Studio Window. After enabling it and restarting OBS you can then load the html files in a browser source.
 
 ## Remote connection
 **Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
