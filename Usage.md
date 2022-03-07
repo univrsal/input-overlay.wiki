@@ -44,10 +44,11 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 #### Mouse deadzone
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
-## WebSocket Server
+## WebSocket Server (Replacement for input history)
 ![screenshot](https://i.imgur.com/lHeT4kZ.png)
 
-The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source. As of now there's only the [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) and an [input-history](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/input-history-windows-keyboard.html) preset. file showing the basics of that feature.
+The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source.
+There is an [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) and an [input-history](https://github.com/univrsal/input-overlay/tree/master/projects/presets/input-history-windows) preset. New presets will be added in the presets folder and zipped as a preset archive with each release.
 For this to work you have to enable the WebSocket server in the input-overlay settings dialog, which is located in the Tools menu at the top of the OBS Studio Window. After enabling it and restarting OBS you can then load the html files in a browser source.
 
 ## Remote connection
