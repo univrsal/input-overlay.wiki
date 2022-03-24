@@ -13,7 +13,7 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) for information on how to use the plugin.
 ### Please note:
 
-- If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_. You can get them here.
+- If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_.
 - The plugin _**does not and will not work with Streamlabs OBS**_!
 - Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
 ## Linux
