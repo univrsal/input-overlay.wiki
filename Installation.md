@@ -10,7 +10,7 @@ Your best bet is to download the installer (Number 1 in the picture), it'll take
 
 ![Installation](https://i.imgur.com/77Pj6yG.png)
 
-**Don't forget to get the presets if you want to use them**
+Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) for information on how to use the plugin.
 ### Please note:
 
 - If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_. You can get them here.
@@ -24,4 +24,4 @@ If you use Ubuntu or Debian you can use the .deb installer inside the zip archiv
 
 You should be able to install the plugin via the [AUR](https://aur.archlinux.org/packages/?O=0&SeB=nd&K=input+overlay&outdated=&SB=n&SO=a&PP=50&do_Search=Go).
 
-**Don't forget to get the presets if you want to use them**
+Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) for information on how to use the plugin.
