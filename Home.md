@@ -46,5 +46,3 @@ Generally you should use [io-cct](./Usage#io-cct) which will find the keycode fo
 You can reach me over
 - [email](mailto:uni@vrsal.de)
 - Here on github
-- [OBS forums](https://obsproject.com/forum/members/universallp.53146/)
-- Discord/the OBS Discord (universal#8427).
