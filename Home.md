@@ -44,5 +44,6 @@ Generally you should use [io-cct](./Usage#io-cct) which will find the keycode fo
 
 ### Contact
 You can reach me over
-- [email](mailto:uni@vrsal.de)
+- Email/XMPP: the first three letters of my username @vrsal.xyz
 - Here on github
+- [In the OBS Forums thread](https://obsproject.com/forum/threads/input-overlay.72759/)
