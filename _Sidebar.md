@@ -2,7 +2,7 @@
 - [Usage](./Usage)
   - [input-overlay](./Usage#input-overlay)
   - [input-history](./InputHistory)
-  - [WebSocket Server](./Usage#websocket-server-replacement-for-input-history)
+  - [WebSocket Server](./Usage#websocket-server)
   - [Remote connection](./Usage#remote-connection)
   - [io-cct](./Usage#io-cct)
 - [Creating presets](Creating-presets)
