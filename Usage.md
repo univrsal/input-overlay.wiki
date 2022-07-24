@@ -44,7 +44,7 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 #### Mouse deadzone
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
-## WebSocket Server (Replacement for input history)
+## WebSocket Server
 ![screenshot](https://i.imgur.com/lHeT4kZ.png)
 
 The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source.
