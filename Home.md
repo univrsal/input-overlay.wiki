@@ -1,19 +1,19 @@
 # input-overlay wiki
 ### Contents
-- [Installation](./Installation)
-- [Usage](./Usage)
-  - [input-overlay](./Usage#input-overlay)
-  - [WebSocket Server](./Usage#wss)
-  - [Remote connection](./Usage#remote-connection)
-  - [io-cct](./Usage#io-cct)
-- [Creating presets](Creating-presets)
-- [Contributing](Contributing)
-  - [Developing](Contributing#Developing)
-  - [Translating](Contributing#Translating)
-  - [Bug reports](Contributing#bug-reports)
-  - [Submitting overlays](Contributing#submitting-overlays)
-- [FAQ](#FAQ)
-- [Contact](#Contact)
+- [Installation](https://github.com/univrsal/input-overlay/wiki/Installation)
+- [Usage](https://github.com/univrsal/input-overlay/wiki/Usage)
+  - [input-overlay](https://github.com/univrsal/input-overlay/wiki/Usage#websocket-server-replacement-for-input-history)
+  - [WebSocket Server](./Usage#websocket-server-replacement-for-input-history)
+  - [Remote connection](https://github.com/univrsal/input-overlay/wiki/Usage#remote-connection)
+  - [io-cct](https://github.com/univrsal/input-overlay/wiki/Usage#io-cct)
+- [Creating presets](https://github.com/univrsal/input-overlay/wiki/Creating-presets)
+- [Contributing](https://github.com/univrsal/input-overlay/wiki/Contributing)
+  - [Developing](https://github.com/univrsal/input-overlay/wiki/Contributing#developing)
+  - [Translating](https://github.com/univrsal/input-overlay/wiki/Contributing#translating)
+  - [Bug reports](https://github.com/univrsal/input-overlay/wiki/Contributing#bug-reports)
+  - [Submitting overlays](https://github.com/univrsal/input-overlay/wiki/Contributing#submitting-overlays)
+- [FAQ](https://github.com/univrsal/input-overlay/wiki#FAQ)
+- [Contact](https://github.com/univrsal/input-overlay/wiki#contact)
 ***
 
 ### FAQ
