@@ -2,7 +2,7 @@
 ### Contents
 - [Installation](https://github.com/univrsal/input-overlay/wiki/Installation)
 - [Usage](https://github.com/univrsal/input-overlay/wiki/Usage)
-  - [input-overlay](https://github.com/univrsal/input-overlay/wiki/Usage#websocket-server-replacement-for-input-history)
+  - [input-overlay](https://github.com/univrsal/input-overlay/wiki/Usage#websocket-server)
   - [input-history](./InputHistory)
   - [WebSocket Server](./Usage#websocket-server-replacement-for-input-history)
   - [Remote connection](https://github.com/univrsal/input-overlay/wiki/Usage#remote-connection)
