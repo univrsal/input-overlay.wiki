@@ -1,7 +1,7 @@
 - [Installation](./Installation)
 - [Usage](./Usage)
   - [input-overlay](./Usage#input-overlay)
-  - [input-history](./InputHistory)
+  - [input-history](./Input-History)
   - [WebSocket Server](./Usage#websocket-server)
   - [Remote connection](./Usage#remote-connection)
   - [io-cct](./Usage#io-cct)
