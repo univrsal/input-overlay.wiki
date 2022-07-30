@@ -18,26 +18,27 @@
 ***
 
 ### FAQ
-**I installed it and it doesn't work, your plugin sucks. (not a real question)**
+#### I installed it and it doesn't work, your plugin sucks. (not a real question)
 
 Did you closely follow the [installation instructions](./Installation)? Did you download the correct version? If the (honest) answer to those questions is 'yes' you can submit an issue and I'll try my best to help you.
 
-**Can you create this overlay for me?**
+#### Can you create this overlay for me?
 
 Generally the answer is no. I made a [tool](./Usage#io-cct), which you can use to create your own overlays. If you run into issues with that (after watching the tutorial video for it) feel free to ask me though.
 
-**Can you add this feature?**
+#### Can you add this feature? 
 
 Unless it's very trivial I don't plan on adding anything after 5.0. You can still submit a request, although I can't guarantee anything.
 
-**Does this work on macOS?**
+#### Does this work on macOS?
 
 Yes and no. The only dependency I use is compatible with macOS, but I won't spend any time myself on porting it.
+So as of right now there's no way of using this on macOS.
 
-**How does this (insert feature) work?**
+#### How does this (insert feature) work?
 You can find explanations for the entire plugin on this wiki.
 
-**Where are the keycodes?**
+#### Where are the keycodes?
 Generally you should use [io-cct](./Usage#io-cct) which will find the keycode for you, otherwise they're here:
 - [Keyboard](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L137)
 - [Mouse](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L393)
