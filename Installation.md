@@ -1,8 +1,8 @@
 ![img](https://i.imgur.com/oqrqnTX.png)
-### 1: Windows installer
-### 2: Manual install files for Windows
+### 1: Windows installer (5 for 32bit)
+### 2: Manual install files for Windows (6 for 32bit)
 ### 3: Preset files **_YOU NEED THESE UNLESS YOU HAVE MADE YOUR OWN PRESET_**
-### 4: Debian installer and files for manual installation on linux
+### 4: Debian installer
 
 ## Windows
 
@@ -18,7 +18,7 @@ Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) f
 - Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
 ## Linux
 
-If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 3 in the screenshot). For other distros you copy the folder "input-overlay" from the zip (Number 4 in the screenshot) into `~/.config/obs-studio/plugins` (you might need to create that path).
+If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 4 in the screenshot). Other distros currently have to either build the plugin from source or [extract the binaries from the debian installer and move them into the correct folders manually](https://vrsal.xyz/issues/linux). If you use the flatpak version of obs I can't help you as I have no experience with it
 
 **For Arch-based linux distros:**
 
