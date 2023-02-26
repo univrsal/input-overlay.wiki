@@ -1,4 +1,6 @@
-![img](https://i.imgur.com/oqrqnTX.png)
+Make sure you always get the [latest](https://github.com/univrsal/input-overlay/releases) release.
+
+![img](https://i.imgur.com/DgWDi35.png)
 ### 1: Windows installer (5 for 32bit)
 ### 2: Manual install files for Windows (6 for 32bit)
 ### 3: Preset files **_YOU NEED THESE UNLESS YOU HAVE MADE YOUR OWN PRESET_**
