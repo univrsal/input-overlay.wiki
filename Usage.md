@@ -42,6 +42,7 @@ This specifies a region in which mouse movements will be ignored. So you can fil
 
 ## WebSocket Server
 **Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
+
 ![screenshot](https://i.imgur.com/qMG8Pp4.png)
 
 The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source.
@@ -77,7 +78,7 @@ So if you want to transfer only mouse and gamepad input from a computer to the h
 
 `io_client -a ws://192.168.2.2 -k -m -n gaming_pc`
 
-Now if the connection has been established, you can choose what input source an overlay should use:
+Now if the connection has been established (you'll have to send at least one input from the client to the host, so press any key or gamepad button or move the mouse), you can choose what input source an overlay should use:
 
 ![source selection](https://i.imgur.com/nt96z9D.png)
 
