@@ -39,7 +39,7 @@ On windows I'd recommend you hold Shift and then right click somewhere inside th
 
 ``id=9,when=0,mask=0x0,x=581,y=475,button=0,clicks=0``
 
-Now what we're interested in are the values ``x=581`` and ``y=475``. Every time you move your mouse in the game the game will put it back to the center of the game screen. So there should now be a lot of lines which all contain roughly the same x and y values. Take the one that appears the most and put the x values as ``horizontal center`` and the y values as ``vertical center``. If you have to screens you can also leave the program running on the second screen so you can monitor the values while in game.
+Now what we're interested in are the values ``x=581`` and ``y=475``. Every time you move your mouse in the game the game will put it back to the center of the game screen. So there should now be a lot of lines which all contain roughly the same x and y values. Take the one that appears the most and put the x values as ``horizontal center`` and the y values as ``vertical center``. If you have two screens you can also leave the program running on the second screen so you can monitor the values while in game.
 
 #### Mouse deadzone
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
