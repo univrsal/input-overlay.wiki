@@ -14,13 +14,9 @@ Now create a new input-overlay source, and provide the source with both the text
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
 
 ### Gamepad Overlay
-The gamepad overlay requires the selection of a gamepad. After connecting a supported gamepad, click on "Reload gamepads" and then pick the device in "Gamepad id" combobox. If your device doesn't show up make sure that you
-- Enabled the gamepad hook in the [configuration dialog](https://i.imgur.com/WBUxQu4.png)
-- Use the correct hook type
+The gamepad overlay requires the selection of a gamepad. After connecting a supported gamepad, click on "Reload gamepads" and then pick the device in "Gamepad id" combobox. Enabled the gamepad hook in the [configuration dialog](https://i.imgur.com/WBUxQu4.png):
 
-![img](https://i.imgur.com/815VaqG.png)
-
-On Windows you can choose between XInput and DirectInput. XInput is preferred as it is more reliable, but DirectInput is required for most gamepads that aren't XBox gamepads.
+![img](https://i.imgur.com/T1z95kn.png)
 
 ### Mouse overlay
 If you use a mouse overlay with movement enabled, you'll be presented with additional options:
@@ -31,7 +27,7 @@ This value determines how much mouse movement impacts the displayed movement. Th
 #### Monitor center
 This option is very useful, since mouse movement is mostly interesting when playing games. With this option enabled the displayed mouse movement will be far more accurate. For this to work you will need to find out the center of your screen (duh). Now it's important to remember, that if you do not play the game in fullscreen, the values you need to put in ``Monitor horizontal center`` and ``Monitor vertical center`` are not the exact center of your screen.
 
-So first of if you do play in full screen, you can assume that horizontal center is ``Screen Width / 2`` and vertical center is ``Screen height / 2``. If that doesn't work you'll have to use the second method.
+So first of if you do play in full screen, you can assume that horizontal center is ``Screen Width / 2`` and vertical center is ``Screen height / 2``. So for a 1080p display that would be `1920 / 2 = 960` for the width and `1080 / 2 = 540` for the height. If that doesn't work you'll have to use the second method.
 
 If you do not play in full screen or using the screen size didn't work, you can use this method. Start the program called ``demo_hook.exe`` (There's also a linux version), which you can get [here](https://github.com/univrsal/libuiohook/releases/tag/1.2.0). The nightly-build.zip contains folders for all operating systems. For Windows you would open ``x86_64-win32-mscv`` and then the ``bin`` folder.
 
@@ -45,30 +41,43 @@ Now what we're interested in are the values ``x=581`` and ``y=475``. Every time 
 This specifies a region in which mouse movements will be ignored. So you can filter out slight movements, which should be ignored. Higher value means more significant movements will be ignored.
 
 ## WebSocket Server
-![screenshot](https://i.imgur.com/lHeT4kZ.png)
+**Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
+![screenshot](https://i.imgur.com/qMG8Pp4.png)
 
 The WebSocket server sends input data formatted as JSON to all connected clients and replaced the input-history source, because the visualization of input history was cumbersome and limited. With the new way inputs can be visualized with the freedom of CSS Animations and JavaScript by receiving them via a WebSocket inside a browser source.
-There is an [example html](https://github.com/univrsal/input-overlay/blob/master/projects/plugin/data/example.html) and an [input-history](https://github.com/univrsal/input-overlay/tree/master/projects/presets/input-history-windows) preset. New presets will be added in the presets folder and zipped as a preset archive with each release.
+There is an [example html](https://github.com/univrsal/input-overlay/blob/master/data/example.html) and an [input-history](https://github.com/univrsal/input-overlay/tree/master/presets/input-history-windows) preset. New presets will be added in the presets folder and zipped as a preset archive with each release.
+
+**Enabling the server**:
+
 For this to work you have to enable the WebSocket server in the input-overlay settings dialog, which is located in the Tools menu at the top of the OBS Studio Window. After enabling it and restarting OBS you can then load the html files in a browser source.
 
 ## Remote connection
 **Please note that this feature is intended for use within a trusted local network since all inputs are sent unencrypted**
 
-The remote connection allows you to connect multiple computers with input-overlay and display their input on stream. For this you'll have to configure input-overlay first, though:
-1. Go to ``Tools`` at the top of obs-studio
-2. Click on ``input-overlay settings``
-3. Open the ``Remote connection`` tab
-4. Check ``Enable remote connection``
-5. Specify which port to use for network communication (default is fine)
-6. Restart obs-studio
+The remote connection allows you to connect multiple computers with input-overlay and display their input on stream. For this you'll have to enable the [WebSocket Server](https://github.com/univrsal/input-overlay/wiki/Usage#websocket-server).
 
-Now you'll have to start the client software on all devices that you want to connect. The client software can be found in the "util" folder inside the release zip. To start it provide it with the following arguments:
+Now you'll have to start the client software on all devices that you want to connect. The client software can be found in the zip archives for each operating system:
 
-``io_client.exe <server ip> <client name> <port>``
+![releases](https://i.imgur.com/9aP7SPU.png)
 
-Run the program with no arguments to see the whole list. The server IP will be shown in the [configuration screen](https://i.imgur.com/WBUxQu4.png) of obs-studio (On linux you'll have to find it out over other methods ``$ ip addr`` or ``$ ipconfig``). This is the local IP address of the computer that runs obs-studio.
+The client takes the following arguments:
+```
+    -h, --help            show this help message and exit
+    -a, --address=<str>   websocket host address (e.g. ws://localhost:16899/)(required)
+    -n, --name=<str>      name of this client (required)
+    -k, --keyboard        enable keyboard hook
+    -m, --mouse           enable mouse hook
+    -g, --gamepad         enable gamepad hook
+    -v, --verbose         enable verbose logging
 
-Now if the connection has been established, you can choose which overlay source the input of which client:
+```
+
+The server IP will be shown in the WebSocket Server tab of the [input overlay configuration screen](https://i.imgur.com/WBUxQu4.png).
+So if you want to transfer only mouse and gamepad input from a computer to the host with the ip 192.168.2.2 you would run the following command:
+
+`io_client -a ws://192.168.2.2 -k -m -n gaming_pc`
+
+Now if the connection has been established, you can choose what input source an overlay should use:
 
 ![source selection](https://i.imgur.com/nt96z9D.png)
 
