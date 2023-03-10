@@ -17,6 +17,9 @@
 - [Contact](https://github.com/univrsal/input-overlay/wiki#contact)
 ***
 
+- [Video tutorial](https://www.youtube.com/watch?v=7DTVIh3w6U8) explaining the installation of the plugin and all new features
+- [Video tutorial](https://www.youtube.com/watch?v=BdJ8OM353qM) explaining the preset editor
+
 ### FAQ
 #### I installed it and it doesn't work, your plugin sucks. (not a real question)
 
