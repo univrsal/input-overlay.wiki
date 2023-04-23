@@ -33,36 +33,4 @@ It's recommended that you get a full build environment of obs-studio. This is on
 After you've got obs built and running (On linux I recommend QtCreator for development) you can now clone this repository with
 ```git clone --recursive https://github.com/univrsal/input-overlay.git```
 
-On linux you can now open the repository in QtCreator or build it directly with ``$ cd input-overlay && mkdir build && cd build && cmake .. && make -j8``. On Windows you'll have to open CMake gui and set the following paths
-- "where is the source code": To the input-overlay repository
-- "where to build the binaries": The folder where you want the binaries to be build (usually a folder called "build" in the repository folder)
-
-Now add the following entries:
-
-Replace **{OBS_SOURCE}** with the path you used for "where is the source code" when building obs studio.
-Replace **{OBS_BINARIES}** with the path you used for "where to build the binaries" when building obs studio.
-Replace **RelWithDebInfo** with Debug or Release, if you build obs studio in debug or release mode.
-
-- "QTDIR", Type: PATH, Value: Same path as when building obs (e.g. D:\Qt\5.15.2\msvc2019_64)`
-- "DepsPath", Type: PATH, Value: Same path as when building obs (e.g. C:\obs-deps\win64)
-- "LibObs_DIR", Type: PATH, Value: "{OBS_BINARIES}\libobs"
-- "LIBOBS_INCLUDE_DIR", Type: PATH, Value: "{OBS_SOURCE}\libobs"
-- "LIBOBS_LIB, Type: FILEPATH, Value: "{OBS_BINARIES}\libobs\RelWithDebInfo\obs.lib"
-- "OBS_FRONTEND_LIB", Type: FILEPATH, Value: "{OBS_BINARIES}\UI\obs-frontend-api\RelWithDebInfo\obs-frontend-api.lib" `
-- "PTHREAD_LIB", Type: FILEPATH, Value: "{OBS_BINARIES}\deps\w32-pthreads\RelWithDebInfo\w32-pthreads.lib" `
-
-Lastly if you only want to build the plugin (not the client software, or the config creation tool) uncheck ``ENABLE_TOOL`` and ``ENABLE_CLIENT``. If these options aren't in the entry list click configure (ignore the error) and they should show up.
-
-Now click configure again (if there's still an error now something's wrong), then generate and finally open project. You should now have a Visual Studio solution with input-overlay.
-
-## Building io-client
-This tool has all its dependencies packed into the repository, so just open CMake gui and set the following options.
-- "where is the source code": To the input-overlay repository
-- "where to build the binaries": The folder where you want the binaries to be build (usually a folder called "build" in the repository folder)
-
-Click configure (ignore the error message), then uncheck ``ENABLE_TOOL`` and ``ENABLE_PLUGIN`` in the list. Now click configure again (if there's still an error something's wrong), then generate and finally open project. You should now have a Visual Studio solution with just io-client.
-
-On linux you can do the process through the terminal:
-```
-cd input-overlay && mkdir build && cmake .. -DENABLE_TOOL=OFF -DENABLE_PLUGIN=OFF && make -j8
-```
+You can then either manually configure and build the plugin or use the scripts in [.github/scripts](https://github.com/univrsal/input-overlay/tree/master/.github/scripts) to do it for you.
