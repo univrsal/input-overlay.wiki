@@ -17,7 +17,7 @@ Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) f
 
 - If you're on a fresh installation of windows or you don't play any games there's a high chance that you don't have the [Visual C++ 2019 Redistributables](https://obsproject.com/visual-studio-2019-runtimes) installed, which are _**required**_.
 - The plugin _**does not and will not work with Streamlabs OBS**_!
-- Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances run one instance as 32bit.
+- Since this plugin hooks into input you shouldn't open two instances of OBS, because it will result in stuttering input. If you do need two instances, you might want to look into [portable mode](https://github.com/obsproject/obs-studio/wiki/install-instructions#portable-version) of obs.
 ## Linux
 
 If you use Ubuntu or Debian you can use the .deb installer inside the zip archive (Number 4 in the screenshot). Other distros currently have to either build the plugin from source or [extract the binaries from the debian installer and move them into the correct folders manually](https://vrsal.xyz/issues/linux). If you use the flatpak version of obs I can't help you as I have no experience with it
