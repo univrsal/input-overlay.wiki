@@ -6,9 +6,9 @@ Since I started this project over a year ago it has increased quite in size, so 
 If you know C/C++ or feel like you want to learn it and need something to motivate you, you are welcome to fork this project and submit any improvements you made. If you need help on how to setup obs-studio in Visual Studio or on linux, feel free to ask me and I'll try to help you out. There's also a page on [compiling](./Compiling) Input Overlay.
 
 The project is devided up into three programs
-- [io-obs](https://github.com/univrsal/input-overlay/tree/master/projects/plugin) - The plugin
+- [io-obs](https://github.com/univrsal/input-overlay/tree/master/src) - The plugin
 - [io-cct](https://github.com/univrsal/input-overlay/tree/master/docs/cct) - The config creation tool 
-- [io-client](https://github.com/univrsal/input-overlay/tree/master/projects/client) - The headless client software
+- [io-client](https://github.com/univrsal/input-overlay/tree/master/client) - The headless client software
 ## Translating
 The plugin has already been translated at least partially by a couple of different people:
 - JellyBrick (Korean)
@@ -18,7 +18,7 @@ The plugin has already been translated at least partially by a couple of differe
 but there're still many languages left and new additions to be added to existing translations, so if you want to help out you can improve existing translations or add new languages by submitting a pull request, or if you don't have github contact me and I'll figure something out.
 
 ## Bug reports
-Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), **make sure to fill out the template or your issue will be closed**, if you do not have github, you can try the obs forums or any other methods of [contacting](../wiki#Contact) me.
+Please submit any bugs on the [issue tracker](https://github.com/univrsal/input-overlay/issues), **make sure to fill out the template or your issue will be closed**, if you do not have github, you can try the obs forums.
 
 ## Submitting overlays
 If you've made a preset and are willing to give it out under the [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), you can send it my way over any [contact method](../wiki#Contact) you want.
