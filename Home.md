@@ -23,7 +23,7 @@
 ### FAQ
 #### I installed it and it doesn't work, your plugin sucks. (not a real question)
 
-Did you closely follow the [installation instructions](./Installation)? Did you download the correct version? If the (honest) answer to those questions is 'yes' you can submit an issue and I'll try my best to help you.
+Did you closely follow the [installation instructions](./Installation)? Did you download the correct version? If the (honest) answer to those questions is 'yes' you can ask for help in the [obs forums thread](https://obsproject.com/forum/threads/input-overlay.72759/).
 
 #### Can you create this overlay for me?
 
@@ -38,7 +38,7 @@ Unless it's very trivial I don't plan on adding anything after 5.0. You can stil
 Yes and no. The only dependency I use is compatible with macOS, but I won't spend any time myself on porting it.
 So as of right now there's no way of using this on macOS.
 
-#### How does this (insert feature) work?
+#### How does (insert feature) work?
 You can find explanations for the entire plugin on this wiki.
 
 #### Where are the keycodes?
@@ -49,6 +49,5 @@ Generally you should use [io-cct](./Usage#io-cct) which will find the keycode fo
 
 ### Contact
 You can reach me over
-- Email/XMPP: the first three letters of my username @vrsal.xyz
-- Here on github
+- The contacts listed on [vrsal.xyz](https://vrsal.xyz)
 - [In the OBS Forums thread](https://obsproject.com/forum/threads/input-overlay.72759/)
