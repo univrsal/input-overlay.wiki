@@ -13,6 +13,10 @@ Now create a new input-overlay source, and provide the source with both the text
 
 That's it. Unless you chose a mouse or gamepad overlay, there's no further configuration needed. If you did here's some information on how to configure them:
 
+#### Apply alpha in linear space
+
+Can be enabled when recording in HDR. Same option as the one in the image source.
+
 ### Gamepad Overlay
 The gamepad overlay requires the selection of a gamepad. After connecting a supported gamepad, click on "Reload gamepads" and then pick the device in "Gamepad id" combobox. Enabled the gamepad hook in the [configuration dialog](https://i.imgur.com/WBUxQu4.png):
 
