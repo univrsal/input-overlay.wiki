@@ -80,7 +80,7 @@ The client takes the following arguments:
 The server IP will be shown in the WebSocket Server tab of the [input overlay configuration screen](https://i.imgur.com/WBUxQu4.png).
 So if you want to transfer only mouse and gamepad input from a computer to the host with the ip 192.168.2.2 you would run the following command:
 
-`io_client -a ws://192.168.2.2 -k -m -n gaming_pc`
+`io_client -a ws://192.168.2.2:16899 -k -m -n gaming_pc`
 
 Now if the connection has been established (you'll have to send at least one input from the client to the host, so press any key or gamepad button or move the mouse), you can choose what input source an overlay should use:
 
