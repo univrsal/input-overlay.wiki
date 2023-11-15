@@ -8,7 +8,7 @@ Make sure you always get the [latest](https://github.com/univrsal/input-overlay/
 
 ## Windows
 
-Your best bet is to download the installer (Number 1 in the picture), it'll take care of everything (except if you installed obs studio to a custom location you might have to check that the path is correct in the installer). You can also install it manually via the zip archive (Number 2 in the picture). Inside it is a folder called "plugin" The contents of that folder need to go in the root folder of your obs installation:
+Your best bet is to download the installer (Number 1 in the picture), it'll take care of everything (except if you installed obs studio to a custom location you might have to check that the path is correct in the installer). You can also install it manually via the zip archive (Number 2 in the picture). Inside it are three folders. The folder "obs-plugins" and "data" need to go in the root folder of your obs installation:
 
 ![Installation](https://i.imgur.com/77Pj6yG.png)
 
