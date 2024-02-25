@@ -1,13 +1,15 @@
 ## input-overlay
+[Video tutorial](https://www.youtube.com/watch?v=7DTVIh3w6U8)
 
 This new source type takes an image and a config file to visualize the current state of different input devices.
 First grab yourself a preset from the presets zip archive, which is provided on the release page.
 
 ![presets](https://i.imgur.com/HWVS8jR.png)
 
-There's a couple of premade and community made ones, so just use whichever you like and extract it or [create your own](./Usage#io-cct). For this test I'll use the WASD preset.
+There's a couple of pre-made and community made ones, so just use whichever you like and extract it to any location or [create your own preset](./Usage#io-cct).
+For this test I'll use the WASD preset.
 
-Now create a new input-overlay source, and provide the source with both the texture and the config file of your chosen preset:
+Now create a new input-overlay source by clicking on the '+' icon in the source dock and selecting "Input Overlay", and provide the source with both the texture (.png file) and the config (.json file) of your chosen preset. In this case "wasd.png" and "wasd-minimal.json" which results in this overlay:
 
 ![obs](https://i.imgur.com/AxzIxqm.png)
 
