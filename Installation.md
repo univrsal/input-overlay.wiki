@@ -29,6 +29,7 @@ You should be able to install the plugin via the [AUR](https://aur.archlinux.org
 
 # Troubleshooting
 After the installation is done you should see both a new source type in the list of sources as well as a new menu option under tools:
+
 ![image](https://github.com/univrsal/input-overlay/assets/8353672/c7eb4734-a0a7-49b8-b28a-a94c36eca5b0)
 ![image](https://github.com/univrsal/input-overlay/assets/8353672/453926dc-b44e-4b75-9be9-fd2950de987c)
 
