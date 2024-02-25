@@ -1,4 +1,7 @@
 - [Installation](./Installation)
+  - [Windows](./Installation#windows)
+  - [Linux](./Installation#linux)
+  - [Troubleshooting](./Installation#troubleshooting)
 - [Usage](./Usage)
   - [input-overlay](./Usage#input-overlay)
   - [input-history](./Input-History)
