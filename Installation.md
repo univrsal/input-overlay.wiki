@@ -38,7 +38,7 @@ If neither of those options show up OBS couldn't load the plugin. If that is the
 12:37:56.741: ---------------------------------
 12:37:56.741:   Loaded Modules:
 [... more lines ...]
-12:37:56.741:     **input-overlay.dll**
+12:37:56.741:     input-overlay.dll
 [... more lines ...]
 12:37:56.741: ---------------------------------
 ```
