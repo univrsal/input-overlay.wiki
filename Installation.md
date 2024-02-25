@@ -1,4 +1,5 @@
 Make sure you always get the [latest](https://github.com/univrsal/input-overlay/releases) release.
+There is also a **[video tutorial](https://www.youtube.com/watch?v=7DTVIh3w6U8)** showing the installation and usage.
 
 ![img](https://i.imgur.com/DgWDi35.png)
 ### 1: Windows installer (5 for 32bit)
@@ -26,4 +27,21 @@ If you use Ubuntu or Debian you can use the .deb installer inside the zip archiv
 
 You should be able to install the plugin via the [AUR](https://aur.archlinux.org/packages/?O=0&SeB=nd&K=input+overlay&outdated=&SB=n&SO=a&PP=50&do_Search=Go).
 
-Now head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) for information on how to use the plugin.
+# Troubleshooting
+After the installation is done you should see both a new source type in the list of sources as well as a new menu option under tools:
+![image](https://github.com/univrsal/input-overlay/assets/8353672/c7eb4734-a0a7-49b8-b28a-a94c36eca5b0)
+![image](https://github.com/univrsal/input-overlay/assets/8353672/453926dc-b44e-4b75-9be9-fd2950de987c)
+
+If neither of those options show up OBS couldn't load the plugin. If that is the case make sure that you followed the installation process closely. You can check [the OBS log](https://obsproject.com/forum/threads/please-post-a-log-with-your-issue-heres-how.23074/) and look for input overlay. It should show up like this
+```
+12:37:56.741: ---------------------------------
+12:37:56.741:   Loaded Modules:
+[... more lines ...]
+12:37:56.741:     **input-overlay.dll**
+[... more lines ...]
+12:37:56.741: ---------------------------------
+```
+
+## After installing
+Head over to [usage](https://github.com/univrsal/input-overlay/wiki/Usage) for information on how to use the plugin.
+
