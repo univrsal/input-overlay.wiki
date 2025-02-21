@@ -33,4 +33,4 @@ It's recommended that you get a full build environment of obs-studio. This is on
 After you've got obs built and running (On linux I recommend QtCreator for development) you can now clone this repository with
 ```git clone --recursive https://github.com/univrsal/input-overlay.git```
 
-You can then either manually configure and build the plugin or use the scripts in [.github/scripts](https://github.com/univrsal/input-overlay/tree/master/.github/scripts) to do it for you.
+Then just run `cmake --preset windows-x64` on windows or `cmake --preset linux-x86_64` on linux inside the cloned input-overlay folder.
