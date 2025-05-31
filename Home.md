@@ -51,4 +51,4 @@ BigNoodleTooOblique and Futura No2 D Demi Bold, you can get the *.psd files [her
 
 
 ### Contact
-You can reach me over the contacts listed on [vrsal.xyz](https://vrsal.xyz)
+You can reach me over the contacts listed on [vrsal.cc](https://vrsal.cc)
