@@ -51,6 +51,4 @@ BigNoodleTooOblique and Futura No2 D Demi Bold, you can get the *.psd files [her
 
 
 ### Contact
-You can reach me over
-- The contacts listed on [vrsal.xyz](https://vrsal.xyz)
-- [In the OBS Forums thread](https://obsproject.com/forum/threads/input-overlay.72759/)
+You can reach me over the contacts listed on [vrsal.xyz](https://vrsal.xyz)
