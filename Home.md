@@ -43,8 +43,14 @@ You can find explanations for the entire plugin on this wiki.
 
 #### Where are the keycodes?
 Generally you should use [io-cct](./Usage#io-cct) which will find the keycode for you, otherwise they're here:
+
+For v5.6 and older:
 - [Keyboard](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L137)
 - [Mouse](https://github.com/kwhat/libuiohook/blob/1.2/include/uiohook.h#L393)
+
+For v5.1 and newer:
+- [Keyboard](https://github.com/TolikPylypchuk/libuiohook/blob/1.3/include/uiohook.h#L142)
+- [Mouse](https://github.com/TolikPylypchuk/libuiohook/blob/1.3/include/uiohook.h#L398)
 
 #### What fonts do the wasd and qwerty presets use?
 BigNoodleTooOblique and Futura No2 D Demi Bold, you can get the *.psd files [here](https://github.com/univrsal/input-overlay/raw/v5.0.0/docs/cct/layout-projects.zip).
