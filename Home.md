@@ -55,6 +55,8 @@ For v5.1 and newer:
 #### What fonts do the wasd and qwerty presets use?
 BigNoodleTooOblique and Futura No2 D Demi Bold, you can get the *.psd files [here](https://github.com/univrsal/input-overlay/raw/v5.0.0/docs/cct/layout-projects.zip).
 
+#### My [gamepad or other arcane input device that I've never heard of] doesn't work, what now?
+I don't know. I only have one gamepad to test with and anything beyond that is a mystery to me. If your game pad works in the [config creation tool](https://github.com/univrsal/input-overlay/wiki/Usage#io-cct) but doesn't work in obs you can try following [these instructions](https://www.youtube.com/watch?v=Tk_eMJpiOb4) to load your gamepad preset in the obs browser source, this defers gamepad input handling to Chromium (i.e. a web browser) which usually work (maybe).
 
 ### Contact
 You can reach me over the contacts listed on [vrsal.cc](https://vrsal.cc)
