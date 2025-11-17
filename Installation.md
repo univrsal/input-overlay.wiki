@@ -27,6 +27,9 @@ If you use Ubuntu or Debian you can use the .deb installer inside the zip archiv
 
 You should be able to install the plugin via the [AUR](https://aur.archlinux.org/packages/?O=0&SeB=nd&K=input+overlay&outdated=&SB=n&SO=a&PP=50&do_Search=Go).
 
+## Note about Wayland and mouse/keyboard input not working
+libuiohook cannot hook into mouse and keyboard input on Wayland and therefore only gamepad overlays will reliably work. If you need keyboard or mouse overlays you either have to use X11 or try running OBS with `QT_QPA_PLATFORM=xcb obs` as a workaround.
+
 # Troubleshooting
 After the installation is done you should see both a new source type in the list of sources as well as a new menu option under tools:
 
