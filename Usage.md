@@ -99,7 +99,7 @@ This program lets you create config JSON files for overlays which can be used wi
 
 Click OK and you can start editing/creating. The controls are:
 - Left click select top most element
-- Right click and dragging moves the view around
+- Clicking the scroll wheel and dragging the mouse moves the view around
 - Scrolling zooms in/out
 
 You can now add, modify and remove elements with the controls on the right. These are the current available types:
